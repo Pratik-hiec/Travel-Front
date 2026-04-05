@@ -1,0 +1,142 @@
+.profile__container {
+   padding: 2rem;
+   background: #fff;
+   border-radius: 10px;
+   box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+   margin: 2rem 0;
+}
+
+.profile__header {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   margin-bottom: 2rem;
+   padding-bottom: 1rem;
+   border-bottom: 1px solid #eee;
+}
+
+.profile__header h2 {
+   margin: 0;
+   color: var(--heading-color);
+}
+
+.profile__content {
+   padding: 1rem 0;
+}
+
+.profile__info {
+   display: flex;
+   gap: 2rem;
+   align-items: flex-start;
+}
+
+.profile__avatar {
+   width: 150px;
+   height: 150px;
+   border-radius: 50%;
+   overflow: hidden;
+   border: 3px solid var(--secondary-color);
+   flex-shrink: 0;
+}
+
+.profile__avatar img {
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+}
+
+.profile__details {
+   flex: 1;
+}
+
+.profile__details p {
+   margin: 1rem 0;
+   font-size: 1.1rem;
+   color: var(--text-color);
+   line-height: 1.6;
+}
+
+.profile__details strong {
+   color: var(--heading-color);
+   margin-right: 0.5rem;
+   min-width: 120px;
+   display: inline-block;
+}
+
+.profile__actions {
+   display: flex;
+   gap: 1rem;
+   margin-top: 2rem;
+}
+
+/* Form Styles */
+.profile__content form {
+   max-width: 600px;
+   margin: 0 auto;
+}
+
+.profile__content .form-group {
+   margin-bottom: 1.5rem;
+}
+
+.profile__content label {
+   display: block;
+   margin-bottom: 0.5rem;
+   color: var(--heading-color);
+   font-weight: 500;
+}
+
+.profile__content input,
+.profile__content textarea {
+   width: 100%;
+   padding: 0.75rem 1rem;
+   border: 1px solid #ddd;
+   border-radius: 5px;
+   font-size: 1rem;
+   transition: border-color 0.3s ease;
+}
+
+.profile__content textarea {
+   resize: vertical;
+   min-height: 100px;
+}
+
+.profile__content input:focus,
+.profile__content textarea:focus {
+   outline: none;
+   border-color: var(--secondary-color);
+}
+
+.profile__content input[type="date"] {
+   padding: 0.6rem 1rem;
+}
+
+@media (max-width: 768px) {
+   .profile__info {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+   }
+
+   .profile__avatar {
+      width: 120px;
+      height: 120px;
+   }
+
+   .profile__details strong {
+      display: block;
+      margin-bottom: 0.25rem;
+   }
+
+   .profile__actions {
+      flex-direction: column;
+   }
+
+   .profile__actions button {
+      width: 100%;
+   }
+
+   .profile__content form {
+      padding: 0 1rem;
+   }
+} 

@@ -1,0 +1,111 @@
+.modern-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  margin: 0;
+  padding: 0;
+}
+
+.modern-logo:hover {
+  transform: scale(1.02);
+  text-decoration: none;
+}
+
+.logo-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-icon svg {
+  width: 100%;
+  height: 100%;
+  color: var(--secondary-color);
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.logo-text-main {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.text-travel {
+  color: var(--secondary-color);
+  font-weight: 600;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.text-journal {
+  color: var(--heading-color);
+  font-weight: 600;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+/* Responsive Design */
+@media only screen and (max-width: 768px) {
+  .modern-logo {
+    gap: 0.6rem;
+  }
+
+  .logo-icon {
+    width: 2.2rem;
+    height: 2.2rem;
+  }
+
+  .text-travel {
+    font-size: 1.4rem;
+  }
+
+  .text-journal {
+    font-size: 1.2rem;
+  }
+}
+
+@media only screen and (max-width: 576px) {
+  .modern-logo {
+    gap: 0.4rem;
+  }
+
+  .logo-icon {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .text-travel {
+    font-size: 1.2rem;
+  }
+
+  .text-journal {
+    font-size: 1rem;
+  }
+}
+
+/* Footer specific styles */
+.footer .modern-logo {
+  margin: 0;
+  padding: 0;
+}
+
+.footer .logo-icon {
+  width: 2rem;
+  height: 2rem;
+} 
